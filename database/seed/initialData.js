@@ -248,18 +248,18 @@ const seedPlatforms = [
 ];
 
 const seedMetricSnapshots = [
-  { bucketHour: '00:00', order: 0, requests: 610, errors: 3, avgLatencyMs: 112 },
-  { bucketHour: '02:00', order: 1, requests: 480, errors: 2, avgLatencyMs: 108 },
-  { bucketHour: '04:00', order: 2, requests: 520, errors: 4, avgLatencyMs: 116 },
-  { bucketHour: '06:00', order: 3, requests: 890, errors: 5, avgLatencyMs: 124 },
-  { bucketHour: '08:00', order: 4, requests: 1540, errors: 8, avgLatencyMs: 138 },
-  { bucketHour: '10:00', order: 5, requests: 2310, errors: 11, avgLatencyMs: 149 },
-  { bucketHour: '12:00', order: 6, requests: 2890, errors: 14, avgLatencyMs: 154 },
-  { bucketHour: '14:00', order: 7, requests: 2640, errors: 18, avgLatencyMs: 162 },
-  { bucketHour: '16:00', order: 8, requests: 3180, errors: 12, avgLatencyMs: 146 },
-  { bucketHour: '18:00', order: 9, requests: 3420, errors: 9, avgLatencyMs: 139 },
-  { bucketHour: '20:00', order: 10, requests: 3690, errors: 11, avgLatencyMs: 134 },
-  { bucketHour: '22:00', order: 11, requests: 3280, errors: 7, avgLatencyMs: 128 }
+  { bucketHour: '00:00', order: 0, requests: 610, errorCount: 3, avgLatencyMs: 112 },
+  { bucketHour: '02:00', order: 1, requests: 480, errorCount: 2, avgLatencyMs: 108 },
+  { bucketHour: '04:00', order: 2, requests: 520, errorCount: 4, avgLatencyMs: 116 },
+  { bucketHour: '06:00', order: 3, requests: 890, errorCount: 5, avgLatencyMs: 124 },
+  { bucketHour: '08:00', order: 4, requests: 1540, errorCount: 8, avgLatencyMs: 138 },
+  { bucketHour: '10:00', order: 5, requests: 2310, errorCount: 11, avgLatencyMs: 149 },
+  { bucketHour: '12:00', order: 6, requests: 2890, errorCount: 14, avgLatencyMs: 154 },
+  { bucketHour: '14:00', order: 7, requests: 2640, errorCount: 18, avgLatencyMs: 162 },
+  { bucketHour: '16:00', order: 8, requests: 3180, errorCount: 12, avgLatencyMs: 146 },
+  { bucketHour: '18:00', order: 9, requests: 3420, errorCount: 9, avgLatencyMs: 139 },
+  { bucketHour: '20:00', order: 10, requests: 3690, errorCount: 11, avgLatencyMs: 134 },
+  { bucketHour: '22:00', order: 11, requests: 3280, errorCount: 7, avgLatencyMs: 128 }
 ];
 
 const seedEvents = [

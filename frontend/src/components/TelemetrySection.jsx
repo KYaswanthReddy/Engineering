@@ -74,7 +74,7 @@ export function TelemetrySection({ metricsSeries, platforms }) {
                     {hoveredPoint.requests.toLocaleString()} req
                   </div>
                   <div style={{ color: 'var(--text-secondary)' }}>
-                    {hoveredPoint.avgLatencyMs} ms · {hoveredPoint.errors} err
+                    {hoveredPoint.avgLatencyMs} ms · {hoveredPoint.errorCount} err
                   </div>
                 </div>
               )}
